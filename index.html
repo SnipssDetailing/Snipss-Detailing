@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Snipss Detailing - Professional car valeting in Frome. Exterior Wash £70, Interior Wash £80, Full Package £80, Deluxe Detail £145. Book online today for Frome's best car valeters. Mobile and on-site services available.">
+    <meta name="keywords" content="Car Valeting, Car Detailing, Exterior Wash, Interior Wash, Full Package, Deluxe Detail, Frome Car Valeters, Snipss Detailing, Mobile Car Cleaning, Professional Car Wash, Eco-friendly Car Cleaning">
+    <meta name="author" content="Snipss Detailing">
+    <title>Snipss Detailing | Professional Car Valeting in Frome</title>
+
+    <style>
+        body { margin:0; font-family:Arial,sans-serif; background:#111; color:#fff; overflow-x:hidden; }
+        a { text-decoration:none; color:inherit; }
+        nav { position:fixed; top:0; width:100%; background:#111; display:flex; justify-content:center; gap:30px; padding:15px 0; z-index:999; border-bottom:1px solid #333; }
+        .logo { height:50px; transition:transform 0.4s, filter 0.4s; }
+        .logo:hover { transform:scale(1.1) rotate(-2deg); filter:drop-shadow(0 0 10px #ff6600); }
+        nav a { color:#fff; font-weight:bold; transition:color 0.3s; }
+        nav a:hover { color:#ff6600; }
+
+        .hero { position:relative; height:100vh; display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; overflow:hidden; background:linear-gradient(to bottom, rgba(0,0,0,0.7), rgba(0,0,0,0.7)); }
+        .hero h1 { font-size:4rem; margin:0; animation:fadeIn 1.5s ease forwards; text-shadow:0 0 10px #ff6600; }
+        .hero p { font-size:1.5rem; margin:10px 0 0; animation:fadeIn 2s ease forwards; }
+        @keyframes fadeIn { 0%{opacity:0; transform:translateY(20px);} 100%{opacity:1; transform:translateY(0);} }
+
+        .particle { position:absolute; border-radius:50%; background:rgba(255,255,255,0.5); pointer-events:none; animation:rise linear infinite; }
+        @keyframes rise { 0%{transform:translateY(0) scale(1); opacity:1;} 100%{transform:translateY(-100vh) scale(0.5); opacity:0;} }
+
+        section { padding:80px 20px; text-align:center; }
+        h2 { font-size:2.5rem; margin-bottom:30px; color:#ff6600; text-shadow:0 0 5px #fff; }
+
+        .service-list, .pricing-table { display:flex; justify-content:center; flex-wrap:wrap; gap:20px; }
+        .service-item, .pricing-item { background:#222; padding:25px; border-radius:15px; width:250px; transition:transform 0.5s, background 0.5s, box-shadow 0.5s; cursor:pointer; box-shadow:0 0 10px rgba(255,102,0,0.3); }
+        .service-item:hover, .pricing-item:hover { transform:scale(1.1) rotateZ(-2deg); background:#333; box-shadow:0 0 40px rgba(255,102,0,0.8); }
+        .pricing-item button { margin-top:15px; padding:12px 25px; border:none; border-radius:10px; background:linear-gradient(45deg,#ff6600,#ff8533); color:#fff; transition:all 0.3s; font-weight:bold; }
+        .pricing-item button:hover { background:linear-gradient(45deg,#ff8533,#ff6600); transform:scale(1.05); }
+
+        .fade-up { opacity:0; transform:translateY(50px); transition:all 0.8s ease-out; }
+        .fade-up.visible { opacity:1; transform:translateY(0); }
+
+        .contact form { display:flex; flex-direction:column; max-width:500px; margin:0 auto; padding:35px; background:rgba(34,34,34,0.85); border-radius:20px; position:relative; overflow:hidden; box-shadow:0 0 20px rgba(255,102,0,0.5); }
+        .contact form::before { content:''; position:absolute; top:0; left:0; width:100%; height:100%; background:linear-gradient(45deg, #ff6600, #ff8533, #ff6600, #ff8533); background-size:400% 400%; animation:glitter 5s linear infinite; opacity:0.25; border-radius:20px; z-index:0; }
+        input, textarea { margin-bottom:15px; padding:15px; border-radius:12px; border:none; font-size:1rem; position:relative; z-index:1; background:#111; color:#fff; }
+        input::placeholder, textarea::placeholder { color:#ccc; }
+        button.submit { padding:14px; border:none; border-radius:12px; background:linear-gradient(45deg,#ff6600,#ff8533); color:#fff; cursor:pointer; font-size:1rem; transition:all 0.3s; position:relative; z-index:1; font-weight:bold; }
+        button.submit:hover { background:linear-gradient(45deg,#ff8533,#ff6600); transform:scale(1.05); }
+
+        @keyframes glitter { 0% {background-position:0% 0%;} 50% {background-position:100% 100%;} 100% {background-position:0% 0%;} }
+
+        footer { text-align:center; padding:35px; background:#111; margin-top:50px; border-top:1px solid #333; }
+
+        @media(max-width:600px){ .service-item,.pricing-item{width:100%;} .hero h1{font-size:3rem;} .hero p{font-size:1.2rem;} nav {gap:15px;} }
+    </style>
+</head>
+<body>
+
+<nav>
+    <div style="display:flex;align-items:center;gap:10px;position:absolute;left:20px;">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXW-LY7kX7NRiwI0aOxl8mT9WngZHcx9Hc3jDhlB2h3Nseq-2i8iSMVKYxsle9YMTvLeA&s&ec=121516174" alt="Snipss Detailing Logo" class="logo"> 
+    </div>
+    <a href="#services">Services</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#faq">FAQ</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<div class="hero">
+    <h1>Snipss Detailing – Professional Car Valeting in Frome</h1>
+    <p>High-end exterior, interior & deluxe car detailing services in Frome and surrounding areas</p>
+</div>
+
+<section class="services" id="services">
+    <h2>Our Services</h2>
+    <div class="service-list">
+        <div class="service-item fade-up">Exterior Wash - £70</div>
+        <div class="service-item fade-up">Interior Wash - £80</div>
+        <div class="service-item fade-up">Basic Full Package - £80</div>
+        <div class="service-item fade-up">Deluxe Detail - £145</div>
+    </div>
+</section>
+
+<section class="reviews" id="reviews">
+    <h2>Customer Reviews</h2>
+    <div class="service-list">
+        <div class="service-item fade-up">“I have just had the two lads from Snipps valet my car and they were extremely polite, well-mannered, and professional. They did an amazing job cleaning the car inside and out — the attention to detail was brilliant. Very impressed with their work and attitude. Highly recommended.”<br><strong>— Neko Daniels</strong></div>
+        <div class="service-item fade-up">“Professional service from two entrepreneurial young guys. Friendly, punctual and did a great job on the car at a fair price. Will definitely book again.”<br><strong>— Chris Frost</strong></div>
+        <div class="service-item fade-up">“Two young lads with a brilliant work ethic — really impressed with the job they did. Friendly, professional, and I’d happily recommend them.”<br><strong>— Jim Sampford</strong></div>
+    </div>
+</section>
+
+<section class="faq" id="faq">
+    <h2>Frequently Asked Questions</h2>
+    <div class="service-list">
+        <div class="service-item fade-up"><strong>Do you bring your own water and power?</strong><br>We rely on your power supply for our equipment. We provide a long extension lead, so access to a plug socket is all we need.</div>
+        <div class="service-item fade-up"><strong>How long does an exterior or interior wash take?</strong><br>An exterior wash usually takes around 45-60 minutes. An interior clean takes about 60-75 minutes depending on the vehicle size and condition.</div>
+        <div class="service-item fade-up"><strong>Do you offer mobile services?</strong><br>Yes, we come to your location anywhere in Frome and nearby areas.</div>
+        <div class="service-item fade-up"><strong>What payment methods do you accept?</strong><br>We accept cash and online payments via bank transfer.</div>
+        <div class="service-item fade-up"><strong>Do I need to book in advance?</strong><br>We recommend booking at least a day in advance to ensure availability.</div>
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <h2>Contact Us</h2>
+    <form name="contact" method="POST" data-netlify="true">
+        <input type="text" name="name" placeholder="Your Name" required>
+        <input type="email" name="email" placeholder="Your Email" required>
+        <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+        <button type="submit" class="submit">Send Message</button>
+    </form>
+</section>
+
+<footer>&copy; 2026 Snipss Detailing. All rights reserved.</footer>
+
+<script>
+const faders=document.querySelectorAll('.fade-up');
+const appearOptions={threshold:0.2, rootMargin:'0px 0px -50px 0px'};
+const appearOnScroll=new IntersectionObserver((entries,observer)=>{entries.forEach(entry=>{if(!entry.isIntersecting) return; entry.target.classList.add('visible'); observer.unobserve(entry.target);});},appearOptions);
+faders.forEach(fader=>appearOnScroll.observe(fader));
+
+const hero=document.querySelector('.hero');
+function createParticle(){
+    const p=document.createElement('div');
+    p.classList.add('particle');
+    const size=Math.random()*20+10;
+    p.style.width=p.style.height=size+'px';
+    p.style.left=Math.random()*window.innerWidth+'px';
+    p.style.background=`rgba(255,255,255,${Math.random()*0.5+0.3})`;
+    p.style.animationDuration=(4+Math.random()*2)+'s';
+    p.style.transform=`translateX(${Math.random()*50-25}px)`;
+    hero.appendChild(p);
+    setTimeout(()=>p.remove(),5000);
+}
+setInterval(createParticle,100);
+</script>
+
+</body>
+</html>
